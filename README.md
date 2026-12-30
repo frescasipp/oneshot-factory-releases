@@ -1,10 +1,12 @@
-# OneShot Factory для Windows
+# OneShot Factory
 
-**[Скачать установщик v1.0](https://github.com)**
+**Ваншоты из ваших лупов · Windows**
 
-**OneShot Factory** — десктопный инструмент для битмейкеров: извлекает отдельные звуки из любых лупов, автоматически настраивает их в ноту **C**, раскладывает по категориям (`Bass`, `Lead`, `Pluck`, `Bell`, `Pad`, `Texture`) и экспортирует в чистый **WAV** прямо на вашем компьютере.
+OneShot Factory выделяет отдельные звуки из лупов, автоматически настраивает их на ноту **C** и раскладывает готовые **WAV** по категориям. Вся обработка происходит на вашем компьютере.
 
-• Бесплатный пробный период на **7 дней** и покупка полной версии: **[@oneshot_factory_bot](https://t.me)**
-• Официальный канал с обновлениями и бесплатными ваншот-паками: **[@oneshot_factory](https://t.me)** *(укажи свой актуальный юзернейм канала)*
+**[Скачать установщик v1.0](https://github.com/frescasipp/oneshot-factory-releases/releases/download/v1.0/OneShot_Factory_Setup_v1.0.exe)** · [SHA-256](SHA256SUMS.txt)
 
-~~~
+## Telegram
+
+- [Бот · @oneshot_factory_bot](https://t.me/oneshot_factory_bot) — 7 дней бесплатно и покупка лицензии.
+- [Канал · @oneshot_factory](https://t.me/oneshot_factory) — обновления и бесплатные паки ваншотов.
