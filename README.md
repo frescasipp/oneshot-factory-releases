@@ -1,13 +1,10 @@
 # OneShot Factory для Windows
 
-[Скачать установщик v1.0](https://github.com/frescasipp/oneshot-factory-releases/releases/download/v1.0/OneShot_Factory_Setup_v1.0.exe) · [SHA-256](SHA256SUMS.txt)
+**[Скачать установщик v1.0](https://github.com)**
 
-OneShot Factory извлекает отдельные звуки из ваших лупов, настраивает их в ноту C и экспортирует в WAV. Обработка выполняется на компьютере.
+**OneShot Factory** — десктопный инструмент для битмейкеров: извлекает отдельные звуки из любых лупов, автоматически настраивает их в ноту **C**, раскладывает по категориям (`Bass`, `Lead`, `Pluck`, `Bell`, `Pad`, `Texture`) и экспортирует в чистый **WAV** прямо на вашем компьютере.
 
-## Проверка загрузки
+• Бесплатный пробный период на **7 дней** и покупка полной версии: **[@oneshot_factory_bot](https://t.me)**
+• Официальный канал с обновлениями и бесплатными ваншот-паками: **[@oneshot_factory](https://t.me)** *(укажи свой актуальный юзернейм канала)*
 
-В папке с установщиком выполните команду PowerShell и сравните результат с [опубликованной суммой](SHA256SUMS.txt).
-
-~~~powershell
-Get-FileHash -Algorithm SHA256 .\OneShot_Factory_Setup_v1.0.exe
 ~~~
