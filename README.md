@@ -9,4 +9,4 @@ OneShot Factory выделяет отдельные звуки из лупов, 
 ## Telegram
 
 - [Бот · @oneshot_factory_bot](https://t.me/oneshot_factory_bot) — 7 дней бесплатно и покупка лицензии.
-- [Канал · @oneshot_factory](https://t.me/oneshot_factory) — обновления и бесплатные паки ваншотов.
+- [Канал · @frescasippppppp](https://t.me/frescasippppppp) — обновления и бесплатные паки ваншотов.
